@@ -168,3 +168,7 @@ include:
   - board: nice_nano@2//zmk
     shield: settings_reset
     artifact-name: nice_nano_v2_settings_reset
+  - board: sparkfun_pro_micro_rp2040//zmk
+    shield: cradio_left
+  - board: sparkfun_pro_micro_rp2040//zmk
+    shield: cradio_right
