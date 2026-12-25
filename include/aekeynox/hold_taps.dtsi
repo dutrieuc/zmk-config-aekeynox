@@ -159,7 +159,7 @@
   #define NAV_LTHUMB_TUCK   &kp LS(TAB)
   #define NAV_LTHUMB_REACH  &none
 #else
-  #define NAV_LTHUMB_TUCK   &kp CAPS
+  #define NAV_LTHUMB_TUCK   &kp LSHIFT
   #define NAV_LTHUMB_REACH  &kp LS(TAB)
 #endif
 
